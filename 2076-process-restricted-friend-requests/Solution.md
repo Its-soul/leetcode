@@ -22,7 +22,7 @@ Instead of checking every person individually, we can use DSU to keep track of g
 - **Time complexity:** O(Q × N / 64) for BitSet operations in the worst case, where Q is the number of requests and N is the number of people.
 - **Space complexity:** O(N² / 64) for storing the friends and banned BitSets.
 
-##### heading
+
 # Code
 ```java []
 class Solution {
